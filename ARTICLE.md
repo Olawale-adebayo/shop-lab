@@ -276,7 +276,7 @@ What surprised me most: **I didn't change the pod or any Kubernetes setting.** T
 
 The full lab guide, written for complete beginners with every command explained line by line, is in my GitHub repository:
 
-👉 **[GitHub: shop-lab](https://github.com/YOUR-USERNAME/shop-lab)**
+👉 **[GitHub: shop-lab](https://github.com/Olawale-adebayo/shop-lab)**
 
 It includes:
 - `README.md`: the complete hands-on lab (Parts A–D, plus cleanup)
